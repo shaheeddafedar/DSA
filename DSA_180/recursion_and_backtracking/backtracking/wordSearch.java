@@ -57,7 +57,6 @@ public class wordSearch {
         return found;
     }
 }
-
 // Time :O(N*M*4*3^L-1);
 // N = Number of rows.
 // M = Number of columns.
