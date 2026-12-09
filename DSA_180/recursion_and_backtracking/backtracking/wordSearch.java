@@ -67,6 +67,7 @@ public class wordSearch {
 // 4 = Four possible directions (up, down, left, right).
 // 3 = After the first move, only 3 directions are possible because we cannot revisit the previous cell.
 
+
 // Space :O(L)
 // Maximum recursion depth is equal to the word length L.
 
